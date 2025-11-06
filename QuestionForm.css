@@ -1,0 +1,80 @@
+.question-form-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 90vh;
+  background-color: #f7f9fc;
+}
+
+.question-form-card {
+  background-color: #fff;
+  width: 600px;
+  padding: 30px 40px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.form-title {
+  text-align: center;
+  font-size: 22px;
+  font-weight: 600;
+  color: #002b5c;
+  margin-bottom: 25px;
+}
+
+.question-form label {
+  display: block;
+  font-weight: 500;
+  margin-top: 15px;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.question-form input,
+.question-form textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.question-form input:focus,
+.question-form textarea:focus {
+  border-color: #0066ff;
+}
+
+.question-form textarea {
+  min-height: 150px;
+  resize: vertical;
+}
+
+.question-form .upload-progress {
+  font-size: 14px;
+  color: #007bff;
+  margin-top: 5px;
+}
+
+.question-form button {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  background-color: #0066ff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.question-form button:hover {
+  background-color: #0052cc;
+}
+
+.question-form button:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}

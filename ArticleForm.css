@@ -1,0 +1,63 @@
+.post-form-container {
+  width: 90%;
+  max-width: 600px;
+  margin: 40px auto;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  padding: 25px 30px;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+.form-heading {
+  text-align: center;
+  font-size: 1.8rem;
+  color: #333;
+  margin-bottom: 25px;
+}
+.post-form label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #444;
+}
+.post-form input[type="text"],
+.post-form textarea,
+.post-form input[type="file"] {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 18px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: border-color 0.2s ease-in-out;
+}
+.post-form input:focus,
+.post-form textarea:focus {
+  border-color: #007bff;
+  outline: none;
+}
+.upload-progress {
+  font-size: 0.95rem;
+  color: #007bff;
+  margin-bottom: 15px;
+}
+.button-container {
+  text-align: center;
+}
+button {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out;
+}
+button:hover {
+  background-color: #0056b3;
+}
+button:disabled {
+  background-color: #999;
+  cursor: not-allowed;
+}
